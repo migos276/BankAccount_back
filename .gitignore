@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.angular/
+__pycache__/
+*.pyc
+db.sqlite3
+.venv/
+test-report.txt
